@@ -10,9 +10,9 @@ http://112.64.108.59:7788
 
 http://106.5.175.170:5678
 
-#  📺 咪视频 
+#  📺 咪视频 https://xymm.de5.net
 
-https://xymm.de5.net
+
 
 CCTV1综合,https://xymm.de5.net/608807420
 
