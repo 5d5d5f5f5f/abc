@@ -99,7 +99,7 @@ CHC家庭影院,https://xymm.de5.net/644368373
 
 东南卫视,https://xymm.de5.net/849116810
 
-海南卫视,http://mg.cttv.vip/947472502
+海南卫视,https://xymm.de5.net/947472502
 
 海峡卫视,https://xymm.de5.net/849119120
 
