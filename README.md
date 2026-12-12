@@ -10,10 +10,60 @@ http://112.64.108.59:7788
 
 http://106.5.175.170:5678
 
+#  📺 咪视频 
 
+https://xymm.de5.net
 
-
-
+CCTV1综合,https://xymm.de5.net/608807420
+CCTV2财经,https://xymm.de5.net/631780532
+CCTV3综艺,https://xymm.de5.net/624878271
+CCTV4中文国际,https://xymm.de5.net/631780421
+CCTV4欧洲,https://xymm.de5.net/608807419
+CCTV4美洲,https://xymm.de5.net/608807416
+CCTV5体育,https://xymm.de5.net/641886683
+CCTV5+体育赛事,https://xymm.de5.net/641886773
+CCTV6电影,https://xymm.de5.net/624878396
+CCTV7国防军事,https://xymm.de5.net/673168121
+CCTV8电视剧,https://xymm.de5.net/624878356
+CCTV9纪录,https://xymm.de5.net/673168140
+CCTV10科教,https://xymm.de5.net/624878405
+CCTV11戏曲,https://xymm.de5.net/667987558
+CCTV12社会与法,https://xymm.de5.net/673168185
+CCTV13新闻,https://xymm.de5.net/608807423
+CCTV14少儿,https://xymm.de5.net/624878440
+CCTV15音乐,https://xymm.de5.net/673168223
+CCTV17农业农村,https://xymm.de5.net/673168256
+CGTN外语纪录,https://xymm.de5.net/609006487
+CGTN阿拉伯语,https://xymm.de5.net/609154345
+CGTN西班牙语,https://xymm.de5.net/609006450
+CGTN法语,https://xymm.de5.net/609006476
+CGTN俄语,https://xymm.de5.net/609006446
+CGTN,https://xymm.de5.net/609017205
+CHC影迷电影,https://xymm.de5.net/952383261
+CHC动作电影,https://xymm.de5.net/644368714
+CHC家庭影院,https://xymm.de5.net/644368373
+东方卫视,https://xymm.de5.net/651632648
+江苏卫视,https://xymm.de5.net/623899368
+广东卫视,https://xymm.de5.net/608831231
+北京卫视,https://xymm.de5.net/630287636
+辽宁卫视,https://xymm.de5.net/630291707
+河北卫视,https://xymm.de5.net/962042070
+江西卫视,https://xymm.de5.net/783847495
+河南卫视,https://xymm.de5.net/790187291
+陕西卫视,https://xymm.de5.net/738910838
+大湾区卫视,https://xymm.de5.net/608917627
+湖北卫视,https://xymm.de5.net/947472496
+吉林卫视,https://xymm.de5.net/947472500
+青海卫视,https://xymm.de5.net/947472506
+东南卫视,https://xymm.de5.net/849116810
+海南卫视,https://xymm.de5.net/947472502
+海峡卫视,https://xymm.de5.net/849119120
+中国农林卫视,https://xymm.de5.net/956904896
+兵团卫视,https://xymm.de5.net/956923145
+宁夏卫视,https://xymm.de5.net/738910535
+重庆卫视,https://xymm.de5.net/738910914
+三沙卫视,https://xymm.de5.net/961023778
+黑龙江卫视,https://xymm.de5.net/738906901
 
 
 
