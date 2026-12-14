@@ -105,7 +105,7 @@ CHC家庭影院,https://xymm.de5.net/644368373
 黑龙江卫视,https://xymm.de5.net/738906901
 
 ## 备用：   https://xymm01.kdns.fr
-### 示例：CCTV1综合,https://xymm.de5.net/608807420
+### 示例：CCTV1综合,https://xymm01.kdns.fr/608807420
 
 
 
