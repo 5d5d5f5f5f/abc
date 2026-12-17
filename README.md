@@ -1,4 +1,4 @@
-#  📺 广东IPTV固定静态部署
+#  📺 广东IPTV固定静态IP=Worker部署
 查看：
 https://gdtv.xymmtv.de5.net
 
